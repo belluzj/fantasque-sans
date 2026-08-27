@@ -1,0 +1,15 @@
+StartChar: filledbox
+Encoding: 9632 9632 736
+Width: 1060
+VWidth: 1918
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+90 93 m 1
+ 90 1007 l 1
+ 1038 1007 l 1
+ 1038 93 l 1
+ 90 93 l 1
+EndSplineSet
+EndChar
